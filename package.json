@@ -1,7 +1,7 @@
 {
   "description": "Automação que detecta servidor MCP com CVE sem correção publicada no npm, como CVE-2026-161558 e CVE-2026-161559, analisa a configuração local e aponta a troca de rota com IA Aplicada explicável.",
   "devDependencies": {
-    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/core": "^10.2.0",
     "@stryker-mutator/vitest-runner": "^10.1.1",
     "@vitest/coverage-v8": "^5.1.2",
     "axe-core": "^4.14.1",
