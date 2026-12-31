@@ -1,0 +1,16 @@
+# Atualização Que Não Vem
+
+> Automação que detecta servidor MCP com CVE sem correção publicada no npm, como CVE-2026-161558 e CVE-2026-161559, analisa a configuração local e aponta a troca de rota com IA Aplicada explicável.
+
+## Documentação
+
+- [README.md](https://github.com/ManoelVictorD/atualizacao-que-nao-vem/blob/main/README.md): visão geral, uso e verificação
+- [docs/PRODUTO.md](https://github.com/ManoelVictorD/atualizacao-que-nao-vem/blob/main/docs/PRODUTO.md): dor, recorte e decisão
+- [docs/MATRIZ-TESTES.md](https://github.com/ManoelVictorD/atualizacao-que-nao-vem/blob/main/docs/MATRIZ-TESTES.md): matriz de testes por camada
+- [docs/DESIGN.md](https://github.com/ManoelVictorD/atualizacao-que-nao-vem/blob/main/docs/DESIGN.md): identidade e design
+- [THREAT-MODEL.md](https://github.com/ManoelVictorD/atualizacao-que-nao-vem/blob/main/THREAT-MODEL.md): modelo de ameaças
+- [SECURITY.md](https://github.com/ManoelVictorD/atualizacao-que-nao-vem/blob/main/SECURITY.md): política de segurança
+
+## Código
+
+- [Repositório](https://github.com/ManoelVictorD/atualizacao-que-nao-vem): código, testes e workflows do CI

@@ -1,0 +1,28 @@
+{
+  "nome": "atualizacao-que-nao-vem",
+  "tipo_interface": "Automação/IA",
+  "secoes": [
+    "industrial-topo",
+    "formulario",
+    "resultado",
+    "fontes"
+  ],
+  "header_nav": "marca-esquerda",
+  "cards": {
+    "geometria": "placa-industrial",
+    "raio": "0px",
+    "sombra": "dura",
+    "colunas": 2
+  },
+  "tipografia": {
+    "display": "ui-monospace, SFMono-Regular, Menlo, monospace",
+    "corpo": "Liberation Sans",
+    "escala": "1.2"
+  },
+  "espacamento": {
+    "ritmo": "16px",
+    "container": "980px"
+  },
+  "grafico": "score-exposicao",
+  "rolagem": "pagina-unica"
+}

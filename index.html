@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atualização Que Não Vem - CVE sem correção no npm: atualizar não resolve, trocar a rota resolve</title>
+<meta name="description" content="Automação que detecta servidor MCP com CVE sem correção publicada no npm, como CVE-2026-161558 e CVE-2026-161559, analisa a configuração local e aponta a troca de rota com IA Aplicada explicável.">
+<meta name="theme-color" content="#171512">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<script src="./frame-buster.js"></script>
+<script src="./observabilidade-ui.js"></script>
+<link rel="preload" href="./src/fonts/liberation-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./src/fonts/liberation-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./src/styles.css">
+<link rel="stylesheet" href="./elevacao-a11y.css">
+<meta property="og:title" content="Atualização Que Não Vem">
+<meta property="og:description" content="Automação que detecta servidor MCP com CVE sem correção publicada no npm, como CVE-2026-161558 e CVE-2026-161559, analisa a configuração local e aponta a troca de rota com IA Aplicada explicável.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Atualização Que Não Vem", "url": "https://manoelvictord.github.io/atualizacao-que-nao-vem/", "description": "Automação que detecta servidor MCP com CVE sem correção publicada no npm, como CVE-2026-161558 e CVE-2026-161559, analisa a configuração local e aponta a troca de rota com IA Aplicada explicável.", "inLanguage": "pt-BR", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+</head>
+<body class="layout-industrial">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-grade">
+    <div class="marca" role="img" aria-label="Atualização Que Não Vem: CVE sem correção no npm: atualizar não resolve, trocar a rota resolve">
+      <p class="marca-nome" aria-hidden="true">Atualização Que Não Vem</p>
+      <p class="marca-tipo" aria-hidden="true">Automação/IA · lote de 31/12/2026</p>
+    </div>
+    <div class="topo-texto">
+      <p class="kicker">CVE-2026-161558 e CVE-2026-161559 · publicadas em 29/12/2026</p>
+      <h1>CVE sem correção no npm: atualizar não resolve, trocar a rota resolve</h1>
+      <p class="sub">Duas CVEs de servidores MCP saíram em <strong>29/12/2026</strong> sem correção no npm: repositório arquivado num caso, conserto só no GitHub no outro. Quem roda a atualização continua vulnerável achando que resolveu. Confira o seu caso e automatize a vigia.</p>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#conferir">Conferir agora</a>
+        <a href="#salvos">Salvos neste aparelho</a>
+        <a href="#fontes">Fontes e datas</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="conteudo" class="coluna">
+  <section id="conferir" class="painel" aria-labelledby="titulo-conferir">
+    <h2 id="titulo-conferir">Conferir com os seus dados</h2>
+    <p class="ajuda">Tudo roda neste aparelho. Nada é enviado, nenhuma conta é pedida e nenhuma senha, CPF ou cartão entra aqui.</p>
+    <form id="form-conferencia" novalidate>
+        <div class="campo"><label for="campo-pacote">Pacote conferido</label><select id="campo-pacote" name="pacote"><option value="gmail">Gmail MCP, CVE-2026-161558</option><option value="godot">Godot MCP, CVE-2026-161559</option><option value="outro">Outro servidor MCP</option></select></div>
+        <div class="campo"><label for="campo-uso">Onde o servidor roda</label><select id="campo-uso" name="uso"><option value="producao">Produção ou conta real</option><option value="trabalho">Máquina de trabalho</option><option value="teste">Teste isolado</option></select></div>
+        <div class="campo campo-check"><label for="campo-ferramentaExposta"><input id="campo-ferramentaExposta" name="ferramentaExposta" type="checkbox" aria-describedby="ajuda-ferramentaExposta"> A ferramenta perigosa está liberada para o agente</label><p class="ajuda" id="ajuda-ferramentaExposta">Baixar anexo no Gmail, criar nó ou cena no Godot.</p></div>
+        <div class="campo"><label for="campo-config">Trecho da configuração MCP, sem segredo</label><textarea id="campo-config" name="config" rows="6" maxlength="20000" aria-describedby="ajuda-config"></textarea><p class="ajuda" id="ajuda-config">Apague token e chave antes de colar. A análise roda no seu aparelho.</p></div>
+      <div class="acoes-form">
+        <button type="submit" class="botao-principal">Conferir</button>
+        <button type="button" id="botao-exemplo" class="botao-secundario">Ver exemplo</button>
+      </div>
+    </form>
+    <div id="resultado" aria-live="polite"></div>
+  </section>
+  <section id="salvos" class="painel" aria-labelledby="titulo-salvos">
+    <h2 id="titulo-salvos">Salvos neste aparelho</h2>
+    <p id="erro-salvos" class="erro" role="alert" hidden></p>
+    <div id="lista-salvos"></div>
+    <div class="acoes-form">
+      <button type="button" id="exportar" class="botao-secundario">Exportar salvos em JSON</button>
+      <label class="botao-secundario rotulo-importar" for="importar">Importar salvos</label>
+      <input id="importar" type="file" accept="application/json" class="oculto">
+    </div>
+  </section>
+  <section id="fontes" class="painel" aria-labelledby="titulo-fontes">
+    <h2 id="titulo-fontes">Fontes, datas e limites</h2>
+    <ul class="fontes">
+        <li><strong>cves</strong>: NVD e GitHub Advisory Database via VulnCheck (29/12/2026): CVE-2026-161558 no servidor Gmail MCP, CVSS 8.8, repositório arquivado e sem correção no npm; CVE-2026-161559 no Godot MCP, CVSS 7.3, correção no GitHub desde abril de 2026 e nunca publicada no npm (fonte de 29/12/2026).</li>
+        <li><strong>fixar</strong>: Boas práticas de Cybersecurity para agente e MCP (dezembro de 2026): fixar versão conferida, bloquear ferramenta perigosa na lista permitida e conferir se a correção está publicada onde se instala (fonte de 29/12/2026).</li>
+        <li><strong>segredo</strong>: Boas práticas de Cybersecurity (dezembro de 2026): segredo fora de arquivo de configuração compartilhável, guardado no cofre do sistema e trocado se já circulou (fonte de 29/12/2026).</li>
+    </ul>
+    <p>Dados conferidos em 31/12/2026 e válidos até 31/03/2027. Depois dessa data o teste de frescor do repositório falha de propósito até as fontes serem reconferidas. Ferramenta educativa e local, sem vínculo com órgão público, banco, loja ou plataforma citada.</p>
+  </section>
+</main>
+<footer class="rodape">
+  <p>Atualização Que Não Vem · código aberto em <a href="https://github.com/ManoelVictorD/atualizacao-que-nao-vem">github.com/ManoelVictorD/atualizacao-que-nao-vem</a> · grátis, offline e sem cadastro.</p>
+</footer>
+<p id="toast" class="toast" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
