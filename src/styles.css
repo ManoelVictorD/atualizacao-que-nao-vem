@@ -93,7 +93,7 @@ button,.rotulo-importar{font:inherit;font-weight:700;border-radius:999px;padding
   .botao-principal,.aba.ativa{background:Highlight;color:HighlightText;border-color:Highlight}
   input,select,textarea{background:Field;color:FieldText;border-color:CanvasText}
   .sinal{border-left-color:CanvasText}
-  .sinal-grave,.sinal-impeditivo{border-left:6px solid Highlight}
+  .sinal-grave,.sinal-impeditivo{border-left:6px solid Highlight} /* design-lint-allow: largura da borda de severidade em cores forcadas, sem token de espaco aplicavel */
   .barra-trilha{border:1px solid CanvasText;background:Canvas}
   .barra-preenchimento{background:Highlight}
   :focus-visible{outline:3px solid Highlight;outline-offset:2px}
