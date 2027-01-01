@@ -85,3 +85,17 @@ button,.rotulo-importar{font:inherit;font-weight:700;border-radius:999px;padding
 @media (max-width:760px){.topo-grade{grid-template-columns:1fr}.barra-linha{grid-template-columns:1fr}.barra-valor{text-align:left}}
 @media print{.nav,.acoes-form,.acoes-resultado,.toast{display:none}body{background:#fff;color:#000}}
 }
+
+@media (forced-colors: active){
+  body,.painel,.marca,.metrica,.veredito-cartao,.detalhe-bi,.regiao-bi{background:Canvas;color:CanvasText;border-color:CanvasText}
+  a,.nav a,.ordenar{color:LinkText}
+  button,.rotulo-importar{border:2px solid ButtonText;color:ButtonText;background:ButtonFace}
+  .botao-principal,.aba.ativa{background:Highlight;color:HighlightText;border-color:Highlight}
+  input,select,textarea{background:Field;color:FieldText;border-color:CanvasText}
+  .sinal{border-left-color:CanvasText}
+  .sinal-grave,.sinal-impeditivo{border-left:6px solid Highlight}
+  .barra-trilha{border:1px solid CanvasText;background:Canvas}
+  .barra-preenchimento{background:Highlight}
+  :focus-visible{outline:3px solid Highlight;outline-offset:2px}
+  .estado-vazio,.estado-erro,.estado-carregando{border-color:CanvasText;color:CanvasText}
+}
